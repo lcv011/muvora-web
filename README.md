@@ -38,7 +38,7 @@ muvora-web/
 10. Google Analytics: cambiar `G-XXXXXXXXXX` por el ID real en cada página.
 
 ## Pendientes opcionales
-- Formulario: crear una cuenta gratis en formspree.io y reemplazar `TU_ID` en contacto.html.
+- Formulario de contacto: al enviarlo abre WhatsApp (+51 962 295 766) con los datos ya escritos.
 - Las fotos del equipo se cargan desde Unsplash (si no cargan, se muestran las iniciales).
 
 Todos los clientes, datos y cifras son ficticios (proyecto académico).

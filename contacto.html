@@ -97,8 +97,8 @@
             </ul>
           </div>
 
-          <!-- Formulario: reemplazar TU_ID por el código de Formspree -->
-          <form class="form reveal" action="https://formspree.io/f/TU_ID" method="post">
+          <!-- Formulario: al enviarlo abre WhatsApp con los datos ya escritos (ver js/main.js) -->
+          <form class="form reveal" id="form-contacto" action="https://wa.me/51962295766" method="get">
             <div class="form__row">
               <div class="form__group">
                 <label for="nombre">Nombre completo</label>
@@ -138,7 +138,8 @@
               <input type="checkbox" required>
               <span>Acepto la <a href="privacidad.html">política de privacidad</a> y el tratamiento de mis datos.</span>
             </label>
-            <button type="submit" class="btn btn--primary">Enviar mensaje</button>
+            <button type="submit" class="btn btn--primary">Enviar por WhatsApp</button>
+            <p class="form__ok" id="form-ok" hidden>¡Gracias! Se abrió WhatsApp con tu mensaje. Solo presiona enviar.</p>
           </form>
         </div>
 
@@ -184,11 +185,12 @@
       <div>
         <h4>Newsletter</h4>
         <p>Tendencias de marketing en tu correo, una vez al mes.</p>
-        <form class="newsletter" action="#" method="post">
+        <form class="newsletter" id="form-newsletter" action="#" method="post">
           <label for="news" class="sr-only">Correo electrónico</label>
           <input type="email" id="news" placeholder="tu@correo.com" required>
           <button type="submit">Unirme</button>
         </form>
+        <p class="newsletter__ok" id="news-ok" hidden>¡Listo! Ya estás suscrito.</p>
       </div>
     </div>
 

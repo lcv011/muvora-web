@@ -839,3 +839,14 @@ img { max-width: 100%; display: block; }
   font-size: 1.2rem;
   margin-top: -6px;
 }
+
+/* ---------- 25. Mensajes de confirmación ---------- */
+.form__ok {
+  margin-top: 18px;
+  background: var(--rosa-claro);
+  color: var(--vino);
+  font-weight: 600;
+  padding: 14px 18px;
+  border-radius: 14px;
+}
+.newsletter__ok { margin-top: 10px; color: var(--crema); font-weight: 600; }

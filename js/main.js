@@ -110,3 +110,35 @@ if (contenedor) {
     contenedor.appendChild(enlace);
   });
 }
+
+/* ---------- 7. Formulario de contacto: enviar por WhatsApp ---------- */
+var formulario = document.getElementById('form-contacto');
+if (formulario) {
+  formulario.addEventListener('submit', function (evento) {
+    evento.preventDefault();
+    var dato = function (id) { return document.getElementById(id).value.trim(); };
+
+    var mensaje =
+      'Hola Muvora, quiero cotizar un proyecto.\n\n' +
+      'Nombre: ' + dato('nombre') + '\n' +
+      'Empresa: ' + (dato('empresa') || '-') + '\n' +
+      'Correo: ' + dato('correo') + '\n' +
+      'Teléfono: ' + (dato('telefono') || '-') + '\n' +
+      'Servicio: ' + dato('servicio') + '\n\n' +
+      'Mensaje: ' + dato('mensaje');
+
+    window.open('https://wa.me/51962295766?text=' + encodeURIComponent(mensaje), '_blank');
+    document.getElementById('form-ok').hidden = false;
+    formulario.reset();
+  });
+}
+
+/* ---------- 8. Newsletter: mensaje de confirmación ---------- */
+var newsletter = document.getElementById('form-newsletter');
+if (newsletter) {
+  newsletter.addEventListener('submit', function (evento) {
+    evento.preventDefault();
+    newsletter.reset();
+    document.getElementById('news-ok').hidden = false;
+  });
+}
