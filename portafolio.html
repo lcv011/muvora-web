@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio | Muvora Estudio Creativo</title>
+  <meta name="description" content="Casos de éxito y proyectos de branding, redes sociales y web.">
+  <link rel="icon" href="img/favicon.png">
+
+  <!-- Tipografías -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=DM+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Google Analytics (reemplazar G-XXXXXXXXXX por tu ID) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+</head>
+<body>
+
+  <a href="#contenido" class="skip-link">Saltar al contenido</a>
+
+  <!-- ========== BARRA DE ACCESIBILIDAD ========== -->
+  <div class="a11y-bar">
+    <div class="container a11y-bar__inner">
+      <p class="a11y-bar__text">Estudio creativo de marketing digital · Lima, Perú</p>
+      <div class="a11y-bar__tools" aria-label="Opciones de accesibilidad">
+        <button type="button" data-a11y="menos" aria-label="Reducir letra">A-</button>
+        <button type="button" data-a11y="normal" aria-label="Tamaño normal">A</button>
+        <button type="button" data-a11y="mas" aria-label="Aumentar letra">A+</button>
+        <button type="button" data-a11y="contraste">Contraste</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== CABECERA ========== -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="header__logo">
+        <img src="img/logo-muvora.png" alt="Muvora Estudio Creativo">
+      </a>
+
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="menu-btn" aria-label="Abrir menú"><span></span></label>
+
+      <nav class="nav" aria-label="Menú principal">
+        <ul class="nav__list">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="portafolio.html" class="activo">Portafolio</a></li>
+          <li><a href="blog.html">Blog y eventos</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+        <form class="search" action="buscar.html" method="get" role="search">
+          <label for="q" class="sr-only">Buscar en el sitio</label>
+          <input type="search" id="q" name="q" placeholder="Buscar...">
+          <button type="submit" aria-label="Buscar">&#9906;</button>
+        </form>
+        <a href="contacto.html" class="btn btn--primary">Cotiza tu proyecto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <section class="page-hero">
+      <div class="container">
+        <ol class="breadcrumb">
+          <li><a href="index.html">Inicio</a></li>
+          <li>Portafolio</li>
+        </ol>
+        <h1>Proyectos que ponemos en movimiento</h1>
+        <p>Una selección de marcas con las que hemos creado, crecido y celebrado resultados.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Filtros hechos solo con CSS -->
+        <div class="filters-wrap">
+          <input type="radio" name="filtro" id="f-todos" checked hidden>
+          <input type="radio" name="filtro" id="f-branding" hidden>
+          <input type="radio" name="filtro" id="f-social" hidden>
+          <input type="radio" name="filtro" id="f-web" hidden>
+          <div class="filters">
+            <label for="f-todos">Todos</label>
+            <label for="f-branding">Branding</label>
+            <label for="f-social">Redes sociales</label>
+            <label for="f-web">Web</label>
+          </div>
+          <div class="works">
+          <a href="contacto.html" class="work reveal" data-cat="branding">
+            <div class="work__img"><div class="cover cover--1">Café Altura</div></div>
+            <div class="work__info">
+              <div>
+                <h3>Café Altura</h3>
+                <p class="work__cat">Rebranding · Packaging</p>
+              </div>
+              <span class="work__result">+40% ventas</span>
+            </div>
+          </a>
+          <a href="contacto.html" class="work reveal" data-cat="social">
+            <div class="work__img"><div class="cover cover--2">Nativa</div></div>
+            <div class="work__info">
+              <div>
+                <h3>Nativa Cosmetics</h3>
+                <p class="work__cat">Redes sociales · Influencers</p>
+              </div>
+              <span class="work__result">+120K seguidores</span>
+            </div>
+          </a>
+          <a href="contacto.html" class="work reveal" data-cat="web">
+            <div class="work__img"><div class="cover cover--4">KÚNTUR</div></div>
+            <div class="work__info">
+              <div>
+                <h3>Kúntur Tech</h3>
+                <p class="work__cat">Sitio web · SEO</p>
+              </div>
+              <span class="work__result">x3 leads</span>
+            </div>
+          </a>
+          <a href="contacto.html" class="work reveal" data-cat="social">
+            <div class="work__img"><div class="cover cover--3">Volcán Fit</div></div>
+            <div class="work__info">
+              <div>
+                <h3>Volcán Fit</h3>
+                <p class="work__cat">Campaña TikTok · Ads</p>
+              </div>
+              <span class="work__result">2.5M vistas</span>
+            </div>
+          </a>
+          <a href="contacto.html" class="work reveal" data-cat="branding">
+            <div class="work__img"><div class="cover cover--5">sumaq</div></div>
+            <div class="work__info">
+              <div>
+                <h3>Sumaq Joyería</h3>
+                <p class="work__cat">Identidad visual · E-commerce</p>
+              </div>
+              <span class="work__result">+65% pedidos</span>
+            </div>
+          </a>
+          <a href="contacto.html" class="work reveal" data-cat="web">
+            <div class="work__img"><div class="cover cover--6">Ruta Andina</div></div>
+            <div class="work__info">
+              <div>
+                <h3>Ruta Andina Travel</h3>
+                <p class="work__cat">Landing page · Google Ads</p>
+              </div>
+              <span class="work__result">-35% costo por lead</span>
+            </div>
+          </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CLIENTES ========== -->
+    <section class="clients" aria-label="Clientes">
+      <div class="container">
+        <p>Más de 80 marcas confían en nosotros</p>
+        <div class="clients__strip">
+          <div class="clients__track"><span class="client-logo client-logo--a">Café Altura</span><span class="client-logo client-logo--b">Kúntur</span><span class="client-logo client-logo--c">nativa</span><span class="client-logo client-logo--d">Volcán Fit</span><span class="client-logo client-logo--a">Sumaq</span><span class="client-logo client-logo--b">Ruta Andina</span><span class="client-logo client-logo--c">brisa surf</span><span class="client-logo client-logo--d">Dulce Lúcuma</span><span class="client-logo client-logo--a">Wayra Moda</span><span class="client-logo client-logo--b">Picantería Rosa</span><span class="client-logo client-logo--a">Café Altura</span><span class="client-logo client-logo--b">Kúntur</span><span class="client-logo client-logo--c">nativa</span><span class="client-logo client-logo--d">Volcán Fit</span><span class="client-logo client-logo--a">Sumaq</span><span class="client-logo client-logo--b">Ruta Andina</span><span class="client-logo client-logo--c">brisa surf</span><span class="client-logo client-logo--d">Dulce Lúcuma</span><span class="client-logo client-logo--a">Wayra Moda</span><span class="client-logo client-logo--b">Picantería Rosa</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--rosa">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__kicker">Testimonios</span>
+          <h2>Clientes felices</h2>
+        </div>
+        <div class="testimonials">
+          <article class="testimonial reveal">
+            <div>
+              <p class="stars" aria-label="5 de 5 estrellas">★★★★★</p>
+              <blockquote>“Muvora entendió nuestra esencia desde el primer día. El rebranding nos posicionó como café de especialidad y las ventas lo demuestran.”</blockquote>
+            </div>
+            <div class="person">
+              <span class="avatar">MC</span>
+              <div><strong>María Cárdenas</strong><span>Gerente, Café Altura</span></div>
+            </div>
+          </article>
+          <article class="testimonial reveal">
+            <div>
+              <p class="stars" aria-label="5 de 5 estrellas">★★★★★</p>
+              <blockquote>“Pasamos de 8 mil a 130 mil seguidores en un año. Su equipo de contenido es creativo, rápido y siempre propone ideas nuevas.”</blockquote>
+            </div>
+            <div class="person">
+              <span class="avatar">DR</span>
+              <div><strong>Daniela Ríos</strong><span>Fundadora, Nativa Cosmetics</span></div>
+            </div>
+          </article>
+          <article class="testimonial reveal">
+            <div>
+              <p class="stars" aria-label="5 de 5 estrellas">★★★★★</p>
+              <blockquote>“Nuestra nueva web triplicó las solicitudes de demo. Excelente comunicación y reportes muy claros cada mes.”</blockquote>
+            </div>
+            <div class="person">
+              <span class="avatar">JQ</span>
+              <div><strong>Jorge Quispe</strong><span>CEO, Kúntur Tech</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== LLAMADO A LA ACCIÓN ========== -->
+    <section class="section">
+      <div class="container">
+        <div class="cta reveal">
+          <h2>¿Listo para mover tu marca?</h2>
+          <p>Cuéntanos tu idea y en menos de 24 horas te enviamos una propuesta a medida.</p>
+          <a href="contacto.html" class="btn btn--light">Cotiza tu proyecto</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== PIE DE PÁGINA ========== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <img src="img/logo-muvora-blanco.png" alt="Muvora" class="footer__logo">
+        <p>Estudio creativo que impulsa marcas con estrategia, creatividad, contenido y crecimiento.</p>
+        <div class="social">
+          <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M7 2h10a5 5 0 015 5v10a5 5 0 01-5 5H7a5 5 0 01-5-5V7a5 5 0 015-5zm0 2a3 3 0 00-3 3v10a3 3 0 003 3h10a3 3 0 003-3V7a3 3 0 00-3-3zm5 3.5a4.5 4.5 0 110 9 4.5 4.5 0 010-9zm0 2a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM17.5 5.5a1 1 0 110 2 1 1 0 010-2z"/></svg></a>
+          <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4 1.7-4 4.2V10H7v4h3v8h4v-8h3l1-4h-4V8.6c0-.4.3-.6.6-.6z"/></svg></a>
+          <a href="https://tiktok.com" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3c.3 2.3 1.8 3.9 4 4.1v3.2c-1.5 0-2.9-.4-4-1.2v6.4A5.5 5.5 0 1110.5 10v3.3a2.3 2.3 0 102 2.2V3z"/></svg></a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4v12H4zM6 3a2 2 0 110 4 2 2 0 010-4zM10 9h4v1.7c.6-1 1.9-2 3.8-2 3.6 0 4.2 2.4 4.2 5.4V21h-4v-6c0-1.5 0-3.3-2-3.3s-2.3 1.6-2.3 3.2V21h-4z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Explora</h4>
+        <ul>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="portafolio.html">Portafolio</a></li>
+          <li><a href="blog.html">Blog y eventos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li>Calle Los Ficus 245, Miraflores</li>
+          <li><a href="tel:+51987654321">+51 987 654 321</a></li>
+          <li><a href="mailto:hola@muvora.pe">hola@muvora.pe</a></li>
+          <li>Lun – Vie · 9:00 a 18:00</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Newsletter</h4>
+        <p>Tendencias de marketing en tu correo, una vez al mes.</p>
+        <form class="newsletter" action="#" method="post">
+          <label for="news" class="sr-only">Correo electrónico</label>
+          <input type="email" id="news" placeholder="tu@correo.com" required>
+          <button type="submit">Unirme</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>&copy; <span class="anio">2026</span> Muvora Estudio Creativo S.A.C. · RUC 20612345678</p>
+        <ul class="footer__legal">
+          <li><a href="privacidad.html">Privacidad y cookies</a></li>
+          <li><a href="mapa-del-sitio.html">Mapa del sitio</a></li>
+          <li><a href="contacto.html">Libro de reclamaciones</a></li>
+        </ul>
+        <span class="ssl">&#128274; Sitio seguro SSL</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== ELEMENTOS FLOTANTES ========== -->
+  <a href="https://wa.me/51987654321?text=Hola%20Muvora%2C%20quiero%20cotizar%20un%20proyecto" class="whatsapp" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"/></svg></a>
+  <a href="#" class="to-top" aria-label="Volver arriba">↑</a>
+
+  <div class="cookies" role="dialog" aria-label="Aviso de cookies">
+    <p>Usamos cookies para analizar las visitas y mejorar tu experiencia. Más info en nuestra <a href="privacidad.html">política de privacidad</a>.</p>
+    <button type="button" class="btn btn--primary">Aceptar</button>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
